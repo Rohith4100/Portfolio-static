@@ -1,9 +1,103 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title> chumma page</title>
-  </head>
-  <body>
-    <h1>Hello--------2nd change on branch second------</h1>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rohith S | Backend and cloud developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="max-w-4xl mx-auto px-5">
+
+  <nav class="flex flex-wrap gap-5 justify-end py-5 font-semibold">
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-8 py-12">
+    <div>
+      <h1 class="text-6xl sm:text-8xl font-extrabold tracking-tight">Rohith S</h1>
+      <p class="mt-5 text-xl max-w-xl">Computer Science student building secure backends and working toward a career in cloud engineering.</p>
+      <p class="mt-6 flex gap-5 font-semibold">
+        <a href="https://github.com/Rohith4100">GitHub</a>
+        <a href="https://www.linkedin.com/in/rohith-s-890081324">LinkedIn</a>
+        <a href="mailto:rohiths4100@gmail.com">Email me</a>
+      </p>
+    </div>
+    <img src="photo.png" alt="Portrait of Rohith S" class="w-40 sm:w-52 rounded-t-full rounded-b-lg">
+  </header>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div>
+      <h3>Software Development Intern, Crenue Technologies</h3>
+      <p class="muted">Dharmapuri, June to July 2026</p>
+      <ul class="list-disc pl-5 mt-3 space-y-1">
+        <li>Independently built CrenueLab, a full-stack lab management prototype with Next.js, FastAPI, SQLAlchemy and PostgreSQL.</li>
+        <li>Developed 44 REST APIs and an 8-table schema.</li>
+        <li>Secured it with JWT, role-based access for 5 roles, bcrypt hashing and input validation.</li>
+        <li>Automated PDF reports with test results and invoices.</li>
+      </ul>
+      <p class="mt-3"><a href="https://github.com/Rohith4100/CrenueLab">View CrenueLab code</a></p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="space-y-8">
+      <article>
+        <h3>Ecom backend</h3>
+        <p class="muted">Spring Boot, Spring Data JPA, Hibernate, PostgreSQL</p>
+        <p class="mt-2">A REST API for products and cart with full CRUD and search, about 10 endpoints tested in Postman. Still being expanded.</p>
+        <p class="mt-2"><a href="https://github.com/Rohith4100/ecom-proj">View Ecom code</a></p>
+      </article>
+      <article>
+        <h3>Smart Fire Exit System</h3>
+        <p class="muted">Arduino and IoT team project, 2025</p>
+        <p class="mt-2">12 smoke sensors, one master and two slave Arduinos locate a fire and guide people to a safer exit.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="grid sm:grid-cols-2 gap-5">
+      <div><dt class="font-semibold">Languages</dt><dd class="muted">Java, Python, C, JavaScript</dd></div>
+      <div><dt class="font-semibold">Backend</dt><dd class="muted">Spring Boot, Spring Data JPA, FastAPI</dd></div>
+      <div><dt class="font-semibold">Frontend</dt><dd class="muted">HTML, CSS, Next.js</dd></div>
+      <div><dt class="font-semibold">Databases</dt><dd class="muted">PostgreSQL, Oracle SQL</dd></div>
+      <div><dt class="font-semibold">Tools</dt><dd class="muted">Git, GitHub, Maven, Docker</dd></div>
+      <div><dt class="font-semibold">Fundamentals</dt><dd class="muted">DSA, OOP, DBMS, Networks, Operating Systems</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div>
+      <h3>Thiagarajar College of Engineering, Madurai</h3>
+      <p>B.E. Computer Science and Engineering, 2024 to 2028. CGPA 8.41/10.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Achievements</h2>
+    <ul class="list-disc pl-5 space-y-1">
+      <li>1st place, CodeSync coding competition (TCE Coders Club)</li>
+      <li>Reached round two of the Adobe University Hackathon</li>
+      <li>Solved 100+ LeetCode and 1,000+ SkillRack problems</li>
+      <li>Certified in Ethical Hacking (IIT Kharagpur) and Social Networks (IIT Madras)</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Open to internships in backend and cloud roles. Write to <a href="mailto:rohiths4100@gmail.com">rohiths4100@gmail.com</a>.</p>
+  </section>
+
+</div>
+</body>
 </html>
